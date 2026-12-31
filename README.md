@@ -6,7 +6,7 @@ Social Science with Data Science student at **UCL**, focusing on **consumer-insi
 - 🔭 **Currently working on:** Longitudinal sentiment tracking of a gaming IP co-branding crisis (comparing public discourse at T+2 days vs. T+30 days)
 - 🌱 **Currently learning:** R (`dplyr`, `ggplot2`, Quarto) for statistical analysis & reproducible reporting
 - 💬 **Open to chat about:** Consumer insights, cultural trends, and bridging research findings with actionable commercial strategy
-- 📫 **Get in touch:** [LinkedIn](https://linkedin.com/in/你的领英ID) · [Email](mailto:你的邮箱)
+- 📫 **Get in touch:** [LinkedIn](www.linkedin.com/in/rina-yuchen-kang-99a313387) · [Email](mailto:1240292365@qq.com)
 
 ---
 
