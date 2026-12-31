@@ -14,7 +14,7 @@ Social Science with Data Science student at **UCL**, focusing on **consumer-insi
 *End-to-end empirical projects combining social listening, bias control, and commercial framing. (Click to expand)*
 
 <details>
-<summary><b>👗 01 | What Shapes Purchase Intent for 'Youthful, Body-Revealing' Fast Fashion?</b> <code>Completed</code></summary>
+<summary><b>👗 01 | What Shapes Purchase Intent for Fast Fashion?</b> <code>Completed</code></summary>
 
 <br>
 
