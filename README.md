@@ -22,7 +22,7 @@ Social Science with Data Science student at **UCL**, focusing on **consumer-insi
 - **Data & Method:** Analysed **7,867 de-identified comments** from Xiaohongshu & Douyin using **Python (`jieba`), SQLite, and R (`dplyr`, `ggplot2`)**. Built a matched neutral-term control group (athleisure/office/yoga wear) to control for search-term stance bias and honestly ruled out 3 initial hypotheses.
 - **Key Findings:** Consumers rarely frame the purchase as an ethical or political debate (experiential vs. abstract-aesthetic words appeared at ~**16:1**). Compared to the control group, category-specific pain points centre on **execution**—fabric quality (**5×**), occasion wearability (**2.5×**), and wardrobe malfunction (**1.8×**)—while fit and comfort are universal complaints.
 - **Business Implication:** Reframed the category from a "controversial aesthetic" into an "under-delivered promise"—pointing to a clear market gap for better-constructed, wearable pieces.
-- 🔗 **[Read Full Report →](https://your-username.github.io/your-repo-name/report.html)** · **[View Repository →](https://github.com/your-username/your-repo-name)**
+- 🔗 **[Read Full Report →](https://rina-kang.github.io/fast-fashion-infantilizing-discourse/report.html)** · **[View Repository →](https://github.com/Rina-Kang/fast-fashion-infantilizing-discourse)**
 
 </details>
 
