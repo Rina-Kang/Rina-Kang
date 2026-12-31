@@ -14,15 +14,17 @@ Social Science with Data Science student at **UCL**, focusing on **consumer-insi
 *End-to-end empirical projects combining social listening, bias control, and commercial framing. (Click to expand)*
 
 <details>
-<summary><b>👗 01 | What Shapes Purchase Intent for Fast Fashion?</b> <code>Completed</code></summary>
+<summary><b>👗 01 | Execution Over Aesthetics: Decoding Consumer Priorities in China’s Body-Conscious Fast-Fashion Segment</b> <code>Completed</code></summary>
 
 <br>
 
-- **Research Question:** How do Chinese consumers who already engage with "pure-desire" (纯欲风) and "spicy-girl" (辣妹装) fast fashion actually evaluate these clothes?
-- **Data & Method:** Analysed **7,867 de-identified comments** from Xiaohongshu & Douyin using **Python (`jieba`), SQLite, and R (`dplyr`, `ggplot2`)**. Built a matched neutral-term control group (athleisure/office/yoga wear) to remove search-term stance bias and honestly ruled out 3 initial hypotheses.
+- **Research Question:** How do Chinese consumers who already engage with body-conscious, trend-driven fast fashion actually evaluate these clothes?
+- **Data & Method:** Analysed **7,867 de-identified comments** from Xiaohongshu & Douyin using **Python (`jieba`), SQLite, and R (`dplyr`, `ggplot2`)**. Built a matched neutral-term control group (athleisure/office/yoga wear) to control for search-term stance bias and honestly ruled out 3 initial hypotheses.
 - **Key Findings:** Consumers rarely frame the purchase as an ethical or political debate (experiential vs. abstract-aesthetic words appeared at ~**16:1**). Compared to the control group, category-specific pain points centre on **execution**—fabric quality (**5×**), occasion wearability (**2.5×**), and wardrobe malfunction (**1.8×**)—while fit and comfort are universal complaints.
 - **Business Implication:** Reframed the category from a "controversial aesthetic" into an "under-delivered promise"—pointing to a clear market gap for better-constructed, wearable pieces.
-- 🔗 **[Read Full Report →](https://你的用户名.github.io/女装项目仓库名/report.html)** · **[View Repository →](https://github.com/你的用户名/女装项目仓库名)**
+- 🔗 **[Read Full Report →](https://your-username.github.io/your-repo-name/report.html)** · **[View Repository →](https://github.com/your-username/your-repo-name)**
+
+</details>
 
 </details>
 
